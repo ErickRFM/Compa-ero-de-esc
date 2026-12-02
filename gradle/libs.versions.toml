@@ -2,7 +2,7 @@
 # Build tooling
 androidGradlePlugin = "8.13.2"
 kotlin = "2.2.21"
-ksp = "2.2.21-2.0.5"
+ksp = "2.3.14"
 
 # Android SDK levels
 compileSdk = "36"
